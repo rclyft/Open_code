@@ -2,27 +2,31 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Learn More</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about the HTML and CSS concepts demonstrated in this project.">
+    <title>Learn More | My Webpage</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav class="navbar">
+<nav class="navbar" aria-label="Main navigation">
     <h2 class="logo">My Webpage</h2>
     <ul class="nav-links">
         <li><a href="index.html">Index</a></li>
         <li><a href="home.html">Home</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="learn_more.html">Learn More</a></li>
+        <li><a href="learn_more.html" aria-current="page">Learn More</a></li>
     </ul>
 </nav>
-<section class="hero">
-    <h1>Learn More</h1>
-    <p>
-        This project demonstrates basic website structure, navigation,
-        hover effects, and transitions using pure HTML and CSS.
-    </p>
-    <a href="home.html"><button class="btn">Back</button></a>
-</section>
+<main>
+    <section class="hero">
+        <h1>Learn More</h1>
+        <p>
+            This project demonstrates basic website structure, navigation,
+            hover effects, and transitions using pure HTML and CSS.
+        </p>
+        <a class="btn" href="home.html">Back</a>
+    </section>
+</main>
 <footer class="footer">
     <p>Learn More Page</p>
 </footer>
